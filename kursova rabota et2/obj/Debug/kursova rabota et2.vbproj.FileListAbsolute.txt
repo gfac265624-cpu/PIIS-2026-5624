@@ -1,0 +1,11 @@
+D:\PIIS\kursova rabota et2\bin\Debug\kursova rabota et2.exe.config
+D:\PIIS\kursova rabota et2\bin\Debug\kursova rabota et2.exe
+D:\PIIS\kursova rabota et2\bin\Debug\kursova rabota et2.pdb
+D:\PIIS\kursova rabota et2\bin\Debug\kursova rabota et2.xml
+D:\PIIS\kursova rabota et2\obj\Debug\kursova rabota et2.vbproj.AssemblyReference.cache
+D:\PIIS\kursova rabota et2\obj\Debug\kursova_rabota_et2.Resources.resources
+D:\PIIS\kursova rabota et2\obj\Debug\kursova rabota et2.vbproj.GenerateResource.cache
+D:\PIIS\kursova rabota et2\obj\Debug\kursova rabota et2.vbproj.CoreCompileInputs.cache
+D:\PIIS\kursova rabota et2\obj\Debug\kursova rabota et2.exe
+D:\PIIS\kursova rabota et2\obj\Debug\kursova rabota et2.xml
+D:\PIIS\kursova rabota et2\obj\Debug\kursova rabota et2.pdb

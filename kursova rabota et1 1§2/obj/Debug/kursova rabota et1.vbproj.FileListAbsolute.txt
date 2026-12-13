@@ -1,0 +1,22 @@
+D:\PIIS\kursova rabota et1\bin\Debug\kursova rabota et1.exe.config
+D:\PIIS\kursova rabota et1\bin\Debug\kursova rabota et1.exe
+D:\PIIS\kursova rabota et1\bin\Debug\kursova rabota et1.pdb
+D:\PIIS\kursova rabota et1\bin\Debug\kursova rabota et1.xml
+D:\PIIS\kursova rabota et1\obj\Debug\kursova rabota et1.vbproj.AssemblyReference.cache
+D:\PIIS\kursova rabota et1\obj\Debug\kursova_rabota_et1.Resources.resources
+D:\PIIS\kursova rabota et1\obj\Debug\kursova rabota et1.vbproj.GenerateResource.cache
+D:\PIIS\kursova rabota et1\obj\Debug\kursova rabota et1.vbproj.CoreCompileInputs.cache
+D:\PIIS\kursova rabota et1\obj\Debug\kursova rabota et1.exe
+D:\PIIS\kursova rabota et1\obj\Debug\kursova rabota et1.xml
+D:\PIIS\kursova rabota et1\obj\Debug\kursova rabota et1.pdb
+D:\PIIS\kursova rabota et1 1§2\bin\Debug\kursova rabota et1.exe.config
+D:\PIIS\kursova rabota et1 1§2\bin\Debug\kursova rabota et1.exe
+D:\PIIS\kursova rabota et1 1§2\bin\Debug\kursova rabota et1.pdb
+D:\PIIS\kursova rabota et1 1§2\bin\Debug\kursova rabota et1.xml
+D:\PIIS\kursova rabota et1 1§2\obj\Debug\kursova rabota et1.vbproj.AssemblyReference.cache
+D:\PIIS\kursova rabota et1 1§2\obj\Debug\kursova_rabota_et1.Resources.resources
+D:\PIIS\kursova rabota et1 1§2\obj\Debug\kursova rabota et1.vbproj.GenerateResource.cache
+D:\PIIS\kursova rabota et1 1§2\obj\Debug\kursova rabota et1.vbproj.CoreCompileInputs.cache
+D:\PIIS\kursova rabota et1 1§2\obj\Debug\kursova rabota et1.exe
+D:\PIIS\kursova rabota et1 1§2\obj\Debug\kursova rabota et1.xml
+D:\PIIS\kursova rabota et1 1§2\obj\Debug\kursova rabota et1.pdb
